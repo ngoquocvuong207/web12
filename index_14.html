@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>CSS làm nổi bật thành phần URL</title>
+  <style>
+    body {
+      font-family: Georgia, serif;
+      background: #0d1117;
+      color: #e6edf3;
+      max-width: 650px;
+      margin: 60px auto;
+      padding: 0 20px;
+    }
+
+    h1 {
+      font-size: 26px;
+      color: #58a6ff;
+      border-bottom: 2px solid #21262d;
+      padding-bottom: 12px;
+      margin-bottom: 24px;
+    }
+
+    p {
+      color: #8b949e;
+      font-size: 14px;
+      margin-bottom: 20px;
+    }
+
+    .url-box {
+      background: #161b22;
+      border: 1px solid #30363d;
+      border-radius: 6px;
+      padding: 16px 20px;
+      font-family: monospace;
+      font-size: 16px;
+      word-break: break-all;
+      margin-bottom: 32px;
+    }
+
+    /* Class tô màu từng thành phần */
+    .protocol { color: #ff7b72; font-weight: bold; }
+    .domain   { color: #79c0ff; font-weight: bold; }
+    .path     { color: #d2a8ff; font-weight: bold; }
+    .query    { color: #56d364; font-weight: bold; }
+    .fragment { color: #e3b341; font-weight: bold; }
+
+    /* Chú thích */
+    .legend {
+      list-style: none;
+      padding: 0;
+      font-size: 14px;
+      font-family: monospace;
+    }
+
+    .legend li {
+      padding: 8px 12px;
+      margin-bottom: 6px;
+      background: #161b22;
+      border-radius: 4px;
+      display: flex;
+      gap: 12px;
+    }
+
+    .legend li span:first-child {
+      min-width: 90px;
+      font-weight: bold;
+    }
+
+    .legend li span:last-child {
+      color: #8b949e;
+    }
+  </style>
+</head>
+<body>
+
+  <h1>CSS làm nổi bật thành phần URL</h1>
+  <p>Dùng <code>span</code> với class CSS để tô màu từng thành phần của URL.</p>
+
+  <div class="url-box">
+    <span class="protocol">https:</span>//<span class="domain">example.com</span><span class="path">/products/list</span><span class="query">?page=2</span><span class="fragment">#top</span>
+  </div>
+
+  <ul class="legend">
+    <li>
+      <span class="protocol">protocol</span>
+      <span>Giao thức truyền tải (https:)</span>
+    </li>
+    <li>
+      <span class="domain">domain</span>
+      <span>Tên miền máy chủ (example.com)</span>
+    </li>
+    <li>
+      <span class="path">path</span>
+      <span>Đường dẫn tài nguyên (/products/list)</span>
+    </li>
+    <li>
+      <span class="query">query</span>
+      <span>Tham số truy vấn (?page=2)</span>
+    </li>
+    <li>
+      <span class="fragment">fragment</span>
+      <span>Neo đến phần tử trong trang (#top)</span>
+    </li>
+  </ul>
+
+</body>
+</html>
